@@ -1,0 +1,131 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f7f7f7;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    height: 90vh;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* Welcome (smaller side) */
+.welcome-section {
+    flex: 1;
+    background: #00897B;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    animation: popIn 1s ease forwards;
+}
+
+.welcome-section h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    font-size: 1rem;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Login (same as last time, not stretched) */
+.login-section {
+    flex: 1.2;   /* keep close to original size */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 350px;   /* fixed size like before */
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+    text-align: left;
+    color: #444;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #00897B;
+    box-shadow: 0px 0px 6px rgba(0,137,123,0.3);
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    background: #00897B;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+input[type="submit"]:hover {
+    background: #00695C;
+}
+
+.error {
+    background: #fdecea;
+    color: #e74c3c;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.success {
+    background: #eafaf1;
+    color: #27ae60;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Pop-in animation */
+@keyframes popIn {
+    0% { 
+        opacity: 0; 
+        transform: translateY(30px) scale(0.9);
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1);
+    }
+}

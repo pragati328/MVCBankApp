@@ -1,0 +1,100 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7f8;   /* slightly lighter than login */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Headings */
+h1, h2 {
+    color: #004d40;   /* deeper teal (not exact same as login, but related) */
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Logout button */
+.logout {
+    float: right;
+    text-decoration: none;
+    background-color: #e63946;   /* red tone for action */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.logout:hover {
+    background-color: #b71c1c;
+    transform: scale(1.05);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.05);
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    background: #00796B;   /* muted teal (related to login but softer) */
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+table tr:hover {
+    background-color: #e0f2f1;  /* soft teal hover */
+    transition: 0.3s ease;
+}
+
+/* Buttons inside table */
+input[type="submit"] {
+    background-color: #00897B;   /* same main teal */
+    border: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    margin: 2px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #00695C;   /* darker teal hover */
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
